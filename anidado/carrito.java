@@ -9,6 +9,9 @@ public class carrito {
     public String getInfo() {
         return "obteniendo informacion...";
     }
+    public String getInstanceId() {
+        return "obteniendo id de instancia...";
+    }
 
     class Item {
         private String nombre;
@@ -36,6 +39,10 @@ public class carrito {
 
         public String getId() {
             return Id;
+        }
+
+        public String getInstanceId() {
+            return carrito.this.getInstanceId();
         }
     }
 }
